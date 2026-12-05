@@ -432,7 +432,7 @@ if (app) {
                 : error.name === 'NotFoundError'
                     ? 'No camera or microphone was found. Connect a device and try again.'
                     : error.name === 'NotReadableError'
-                        ? 'Chrome could not open your camera or microphone. Another browser or app may already be using the device. Close it there and retry, or join from a second device.'
+                        ? 'Your browser could not open your camera or microphone. Another app may already be using the device. Close it there and retry, or join from a second device.'
                     : error.message;
             setFormMessage(joinErrorMessage);
         } finally {
